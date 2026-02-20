@@ -1,4 +1,39 @@
+@import url("https://fonts.googleapis.com/css2?family=Inter:wght@100..900&display=swap");
 @import "tailwindcss";
 
+:root {
+  --gradient-start: #1952f1;
+  --gradient-end: #418df8;
+  --border-gradient-start: #6095db;
+  --border-gradient-end: #1650eb;
+  --ring: #00000014;
+  --muted: #6d6d6d;
+  --heading-gradient-start: #020218;
+  --heading-gradient-end: #1948bd;
+}
 
+@theme inline {
+  --font-sans: "Inter", sans-serif;
+  --color-gradient-start: var(--gradient-start);
+  --color-gradient-end: var(--gradient-end);
+  --color-border-gradient-start: var(--border-gradient-start);
+  --color-border-gradient-end: var(--border-gradient-end);
+  --color-button-ring: var(--button-ring);
+  --color-heading-gradient-start: var(--heading-gradient-start);
+  --color-heading-gradient-end: var(--heading-gradient-end);
+}
 
+@layer base {
+  body {
+    @apply font-sans;
+  }
+}
+
+.hero-bg {
+  background: linear-gradient(
+    183.44deg,
+    rgba(202, 235, 253, 0.61) 4.45%,
+    rgba(206, 213, 249, 0.61) 20.94%,
+    rgba(255, 255, 255, 0.61) 38.74%
+  );
+}
