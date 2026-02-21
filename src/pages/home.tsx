@@ -3,8 +3,8 @@ import Navbar from "../components/navbar";
 
 const Homepage = () => {
   return (
-    <div className="h-dvh hero-bg">
-      <div className=" max-w-6xl px-4 text-center mx-auto py-4.5">
+    <div className="h-dvh w-full">
+      <div className=" px-4 text-center py-4.5 w-full hero-bg">
         <Navbar />
 
         <main className="pt-7">
