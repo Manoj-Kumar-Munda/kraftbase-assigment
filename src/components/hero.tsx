@@ -108,7 +108,7 @@ const Hero = () => {
             <ArrowUpRight />
           </Button>
 
-          <Button variant="primary" className="flex gap-2">
+          <Button variant="secondary" className="flex gap-2">
             How we work
             <ArrowDownRight />
           </Button>

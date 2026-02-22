@@ -10,12 +10,14 @@ interface ButtonProps {
 
 const Button = ({ children, className, variant = "default" }: ButtonProps) => {
   const variantClass = {
-    default: "px-6 py-3 rounded-3xl",
-    primary: "rounded-[18px] py-3.5 w-54.5 ring-offset-10 ring-black/10 ring-4",
-    secondary: " rounded-[18px] shadow-[0_80px_140px_0px_#1F2A4A1A] ",
+    default: "px-6 py-3 rounded-3xl btn-gradient",
+    primary:
+      "rounded-[18px] btn-gradient py-3.5 w-54.5 ring-offset-10 ring-black/10 ring-4",
+    secondary:
+      "  shadow-[0_80px_140px_0px_#1F2A4A1A] rounded-[18px] py-3.5 w-54.5 ring-offset-10 ring-black/10 ring-4 text-muted",
   };
   const baseClass =
-    "btn-gradient text-white text-lg font-bold flex items-center justify-center gap-2 cursor-pointer";
+    " text-white text-lg font-bold flex items-center justify-center gap-2 cursor-pointer";
   return (
     <button className={cn(baseClass, variantClass[variant], className)}>
       {children}
