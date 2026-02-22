@@ -4,32 +4,105 @@ import Button from "./button";
 import Heading from "./heading";
 
 import OrgMarquee from "./org-marquee";
+import heroScore from "../assets/hero-score.png";
+import heroService from "../assets/hero-service.png";
+import heroStats from "../assets/hero-stats.png";
+import heroUser1 from "../assets/hero-user-1.png";
+import heroUser2 from "../assets/hero-user-2.png";
+import DollarIcon from "../assets/DollarIcon.svg?react";
+import FlashIcon from "../assets/ServiceFlashIcon.svg?react";
+import SpeedometorIcon from "../assets/speedometor.svg?react";
+import CallIcon from "../assets/CallIcon.svg?react";
+
+const HeroCards = () => {
+  return (
+    <div className="absolute top-0 left-1/2 -translate-x-1/2 h-full w-full hidden 8xl:block  z-10 max-w-8xl">
+      {/* left cards */}
+      <div className="rotate-[9.38deg] w-[361px] h-[388px] top-6 relative shadow-[32px_88px_180px_0px_#1F354A14] rounded-4xl">
+        <div className="absolute top-16 -right-10 rounded-full flex justify-center items-center z-20 size-19.5 -rotate-12 bg-[linear-gradient(167.72deg,#FFFFFF_13.13%,#EEEFFA_51.81%,#FFFFFF_88.32%)]">
+          <SpeedometorIcon />
+        </div>
+        <div className="w-full h-full absolute -z-10 top-12 -rotate-9 scale-110 rounded-4xl bg-white/70" />
+        <img
+          src={heroScore}
+          alt="operation-health"
+          className="object-contain drop-shadow-[32px_88px_180px_#1F354A14]"
+        />
+      </div>
+
+      <div className="w-[334px] h-[308px] -rotate-[5.27deg]  relative top-12">
+        <div className="w-full h-full absolute -z-10 top-8 -left-12 -rotate-9 rounded-4xl bg-white/80 scale-105 shadow-[32px_88px_180px_0px_#1F354A14]" />
+        <img
+          src={heroService}
+          alt="hero-service"
+          className="object-contain shadow-[32px_88px_180px_#1F354A14] rounded-4xl"
+        />
+
+        <div className="absolute bottom-2 left-10 rounded-full flex justify-center items-center z-20 size-15 -rotate-12 bg-[linear-gradient(167.72deg,#FFFFFF_13.13%,#EEEFFA_51.81%,#FFFFFF_88.32%)]">
+          <FlashIcon className="size-9 rounded-full" />
+        </div>
+      </div>
+
+      {/* right cards */}
+      <div className="absolute top-0 right-0 flex flex-col items-end">
+        <div className="relative">
+          <div className="w-[448px] h-[420px] relative top-7 -right-32 rotate-9 shadow-[32px_88px_180px_0px_#1F354A14] rounded-4xl">
+            <div className="absolute -top-11 right-56 rounded-full flex justify-center items-center z-20 size-19 -rotate-12 bg-[linear-gradient(167.72deg,#FFFFFF_13.13%,#EEEFFA_51.81%,#FFFFFF_88.32%)] shadow-[0_24px_100px_0_#1F2A4A2E]">
+              <DollarIcon />
+            </div>
+            <div className="w-full h-full absolute -z-10 top-12 -left-10 -rotate-15 scale-105 rounded-4xl bg-white/55 shadow-[32px_88px_180px_0px_#1F354A14]" />
+            <img
+              src={heroStats}
+              alt="hero-stats"
+              className="object-contain drop-shadow-[32px_88px_180px_#1F354A14]"
+            />
+          </div>
+
+          <div className="relative z-10 -rotate-2 -right-1/4 top-20 shadow-[-72px_40px_140px_0px_#1F354A1A] rounded-4xl w-fit">
+            <div className="absolute size-17.5 rounded-full flex justify-center items-center z-20 -rotate-12 -top-10 left-20 bg-[linear-gradient(167.72deg,#FFFFFF_13.13%,#EEEFFA_51.81%,#FFFFFF_88.32%)] shadow-[0_24px_100px_0_#1F2A4A2E]">
+              <CallIcon className="size-9.5" />
+            </div>
+            <img src={heroUser1} className="h-33" />
+          </div>
+
+          <div className="relative -z-10 -right-[60%] top-[80px] w-fit rotate-4">
+            <div className="w-full h-full absolute -z-10 top-3 -left-5 -rotate-3 rounded-[24px] bg-white/70 shadow-[-72px_40px_140px_0px_#1F354A1A] backdrop-blur-md" />
+            <img
+              src={heroUser2}
+              className="h-[70px] object-contain rounded-[20px] shadow-[-72px_40px_140px_0px_#1F2A4A1A]"
+            />
+          </div>
+        </div>
+      </div>
+    </div>
+  );
+};
 
 const Hero = () => {
   return (
-    <section className="w-full relative">
-      {/* left hero cards */}
+    <section className="w-full relative overflow-x-clip overflow-y-visible">
+      <HeroCards />
 
-      <div className="max-w-6xl mx-auto space-y-16">
+      <div className="max-w-6xl mx-auto space-y-16 relative z-20 pt-10">
         <div className="space-y-8">
           <div className="inline-flex gap-4 items-center">
             <AvatarGroup />
-            <span className="text-muted text-2xl tracking-normal font-medium capitalize">
+            <span className="text-muted text-xl lg:text-2xl tracking-normal font-medium capitalize">
               Businesses rely on Collectedge
             </span>
           </div>
           <Heading as="h1" className="leading-[1.14]">
-            Unified Platform for Late-Stage DPD Resolution
+            Unified Platform for Late-Stage DPD Resolution.
           </Heading>
         </div>
 
-        <p className="text-2xl text-muted font-medium">
+        <p className="text-xl lg:text-2xl text-muted font-medium">
           Our tool is designed with agencies & collection managers in mind,
-          <br />
+          <br className="hidden md:block" />
           ensuring user-friendly experience tailored to their needs
         </p>
 
-        <div className="inline-flex gap-11 items-center">
+        <div className="inline-flex gap-6 lg:gap-11 items-center">
           <Button variant="primary">
             Get free Trial
             <ArrowUpRight />
