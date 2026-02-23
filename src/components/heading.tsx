@@ -7,9 +7,9 @@ type HeadingProps = HTMLAttributes<HTMLHeadingElement> & {
 };
 
 const headingStyles = {
-  h1: "text-8xl -tracking-[5%] leading-tight font-semibold bg-linear-[109.6deg] from-heading-gradient-start from-[52.82%] to-heading-gradient-end to-[103.54%]",
-  h2: "text-5xl tracking-tight leading-tight font-semibold bg-linear-[109.6deg] from-heading-gradient-start from-[52.82%] to-heading-gradient-end to-[103.54%]",
-  h3: "text-3xl tracking-tight leading-tight font-semibold bg-linear-[106.01deg] from-heading-gradient-start from-[50.33%] to-heading-gradient-end to-[94.05%]",
+  h1: "text-8xl leading-tight font-semibold bg-linear-[109.6deg] from-heading-gradient-start from-[52.82%] to-heading-gradient-end to-[103.54%]",
+  h2: "text-[3.125rem] tracking-tight leading-tight font-semibold bg-linear-[109.6deg] from-heading-gradient-start from-[52.82%] to-heading-gradient-end to-[103.54%]",
+  h3: "text-[2.5rem] tracking-tight leading-tight font-semibold bg-linear-[106.01deg] from-heading-gradient-start from-[50.33%] to-heading-gradient-end to-[94.05%]",
   h4: "text-2xl tracking-tight leading-tight font-semibold bg-linear-[106.01deg] from-heading-gradient-start from-[50.33%] to-heading-gradient-end to-[94.05%]",
 };
 
@@ -22,7 +22,7 @@ const Heading = ({
   return (
     <Tag
       className={cn(
-        "bg-clip-text text-transparent",
+        "bg-clip-text text-transparent -tracking-[5%]",
         headingStyles[Tag],
         className,
       )}

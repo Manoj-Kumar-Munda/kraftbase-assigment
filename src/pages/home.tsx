@@ -1,6 +1,6 @@
 import Hero from "../components/hero";
 import Navbar from "../components/navbar";
-import SectionHeader from "../components/section-heading";
+import FeatureSection from "../components/features";
 
 const Homepage = () => {
   return (
@@ -10,16 +10,7 @@ const Homepage = () => {
 
         <main className="pt-7">
           <Hero />
-
-          {/* features section */}
-          <section className="mt-30">
-            <SectionHeader subTitle="For Lenders">
-              We're changing the game with one
-              <br /> complete agency management tool
-            </SectionHeader>
-          </section>
-
-          {/* lenders */}
+          <FeatureSection />
         </main>
       </div>
     </div>
