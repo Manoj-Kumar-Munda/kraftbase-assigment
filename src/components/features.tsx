@@ -25,6 +25,15 @@ import CodeToFlashLine from "../assets/code-to-flash.svg?react";
 import DbToFlashLine from "../assets/db-to-flash.svg?react";
 import WalletToFlashLine from "../assets/wallet-to-flash.svg?react";
 
+import AnalyticsIcon from "../assets/analytics-up.svg?react";
+import HeroStatsImage from "../assets/hero-stats.png";
+import OperationalHealthImage from "../assets/hero-score.png";
+import { Plus } from "lucide-react";
+import DiscoverIcon from "../assets/discover.svg?react";
+
+import ServicesImage from "../assets/hero-service.png";
+import ServiceEnquiryImage from "../assets/service-enquiry.png";
+
 /*Card 1 */
 const IntuitiveCard = () => (
   <LendersCard className="pl-15 pr-15 border-t border-r">
@@ -154,6 +163,93 @@ const CustomizableCard = () => (
   </LendersCard>
 );
 
+/*Card 3*/
+const DataCard = () => (
+  <LendersCard className="p-15 border-t border-r overflow-hidden">
+    <div className="flex flex-col gap-6 text-start">
+      <CardHeader
+        cardTitle="Driven by Data"
+        icon={<AnalyticsIcon className="size-9.5" />}
+      />
+
+      <CardDescription>
+        Our data-driven approach equips collection managers with insights
+        <br /> to make informed & actionable decisions
+      </CardDescription>
+    </div>
+
+    <CardContent className="relative overflow-visible flex items-center justify-center p-0 pt-10 pb-14 gap-6">
+      <div>
+        <img
+          src={HeroStatsImage}
+          alt="hero-stats"
+          className="h-[358px] object-contain rounded-4xl"
+          style={{
+            boxShadow: "0px 20px 170px 0px #1F354A2E",
+          }}
+        />
+      </div>
+
+      <div className="flex flex-col justify-center gap-5">
+        <div>
+          <img
+            src={OperationalHealthImage}
+            className="h-[220px]"
+            alt=""
+            style={{
+              boxShadow: "0px 40px 140px 0px #1F354A14",
+            }}
+          />
+        </div>
+
+        <div
+          className="h-20 w-41.5 border-2 border-dashed border-gradient-start rounded-2xl flex justify-center items-center"
+          style={{
+            background:
+              "linear-gradient(93.66deg, rgba(25, 82, 241, 0.14) 0%, rgba(65, 141, 248, 0.14) 98.87%)",
+          }}
+        >
+          <Plus className="text-gradient-start" />
+        </div>
+      </div>
+    </CardContent>
+  </LendersCard>
+);
+
+/*Card 4*/
+const AgencyPartnersCard = () => {
+  return (
+    <LendersCard className="border-t pt-15 pl-15 pr-0">
+      <CardHeader
+        cardTitle="Discover Agency Partners"
+        icon={<DiscoverIcon className="size-9.5" />}
+      />
+
+      <CardDescription className="text-start">
+        Discover top-performing, tech-driven agencies designed to
+        <br /> deliver results with minimal overhead.
+      </CardDescription>
+
+      <CardContent className="grow border flex justify-center items-center">
+        <div className="relative">
+          <img
+            src={ServicesImage}
+            alt=""
+            className="h-[318px] rounded-4xl rotate-3"
+            style={{
+              boxShadow: "0px 40px 140px 0px #1F354A26",
+            }}
+          />
+
+          <div className="absolute z-10 -right-1/3 -rotate-8 -bottom-6">
+            <img className="h-27" src={ServiceEnquiryImage} alt="" />
+          </div>
+        </div>
+      </CardContent>
+    </LendersCard>
+  );
+};
+
 const FeatureSection = () => {
   return (
     <section className="mt-30 mx-auto">
@@ -166,6 +262,8 @@ const FeatureSection = () => {
         <div className="grid grid-cols-2 max-w-fit mx-auto">
           <IntuitiveCard />
           <CustomizableCard />
+          <DataCard />
+          <AgencyPartnersCard />
         </div>
       </Container>
     </section>
