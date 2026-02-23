@@ -52,7 +52,7 @@ const LendersCard = ({
   return (
     <div
       className={cn(
-        "flex flex-col min-w-0 gap-10 overflow-hidden max-w-fit pb-15 pt-15 border-black/10",
+        "flex flex-col min-w-0 gap-10 overflow-hidden h-full pb-15 pt-15 border-black/10 bg-white",
         className,
       )}
     >

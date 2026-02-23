@@ -1,6 +1,7 @@
 import Hero from "../components/hero";
 import Navbar from "../components/navbar";
 import FeatureSection from "../components/features";
+import AgencySection from "../components/agency-section";
 
 const Homepage = () => {
   return (
@@ -11,6 +12,7 @@ const Homepage = () => {
         <main className="pt-7">
           <Hero />
           <FeatureSection />
+          <AgencySection />
         </main>
       </div>
     </div>
