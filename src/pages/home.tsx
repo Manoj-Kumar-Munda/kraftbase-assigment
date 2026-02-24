@@ -3,6 +3,7 @@ import Navbar from "../components/navbar";
 import FeatureSection from "../components/features";
 import AgencySection from "../components/agency-section";
 import TestimonialSection from "../components/testimonial-section";
+import ContactSection from "../components/contact-section";
 
 const Homepage = () => {
   return (
@@ -15,6 +16,7 @@ const Homepage = () => {
           <FeatureSection />
           <AgencySection />
           <TestimonialSection />
+          <ContactSection />
         </main>
       </div>
     </div>

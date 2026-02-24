@@ -100,7 +100,7 @@ const TestimonialCard = ({ isCurrentActive }: { isCurrentActive: boolean }) => {
 
 const TestimonialSection = () => {
   return (
-    <section className="mt-45 overflow-x-hidden w-full pb-20">
+    <section className="mt-45 overflow-x-hidden w-full pb-10">
       <Container className="flex flex-col items-center">
         <SectionHeader subTitle="For Agencies">
           Trusted by Professionals
