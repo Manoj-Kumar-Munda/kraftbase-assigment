@@ -81,7 +81,7 @@ const HeroCards = () => {
 
 const Hero = () => {
   return (
-    <section className="w-full relative overflow-x-clip overflow-y-visible text-center">
+    <section className="w-full relative overflow-y-visible text-center">
       <HeroCards />
 
       <div className="max-w-6xl mx-auto space-y-8 sm:space-y-16 relative z-20 pt-10">
@@ -101,15 +101,15 @@ const Hero = () => {
           ensuring user-friendly experience tailored to their needs
         </BodyText>
 
-        <div className="inline-flex gap-6 lg:gap-11 items-center">
+        <div className="flex gap-6 sm:gap-11 items-center justify-center">
           <Button variant="primary">
             Get free Trial
-            <ArrowUpRight  className="size-4 sm:size-6"/>
+            <ArrowUpRight className="size-4 sm:size-6" />
           </Button>
 
           <Button variant="secondary" className="flex gap-2">
             How we work
-            <ArrowDownRight className="size-4 sm:size-6"/>
+            <ArrowDownRight className="size-4 sm:size-6" />
           </Button>
         </div>
       </div>

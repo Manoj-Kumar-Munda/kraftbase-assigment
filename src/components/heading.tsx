@@ -7,10 +7,10 @@ type HeadingProps = HTMLAttributes<HTMLHeadingElement> & {
 };
 
 const headingStyles = {
-  h1: "text-4xl sm:text-6xl lg:text-8xl leading-tight font-semibold bg-linear-[109.6deg] from-heading-gradient-start from-[52.82%] to-heading-gradient-end to-[103.54%]",
-  h2: "text-2xl sm:text-3xl lg:text-[3.125rem] tracking-tight leading-tight font-semibold bg-linear-[109.6deg] from-heading-gradient-start from-[52.82%] to-heading-gradient-end to-[103.54%]",
-  h3: "text-xl sm:text-3xl lg:text-[2.5rem] tracking-tight leading-tight font-semibold bg-linear-[106.01deg] from-heading-gradient-start from-[50.33%] to-heading-gradient-end to-[94.05%]",
-  h4: "text-xl sm:text-2xl lg:text-4xl tracking-tight leading-tight font-semibold bg-linear-[106.01deg] from-heading-gradient-start from-[50.33%] to-heading-gradient-end to-[94.05%]",
+  h1: "text-4xl md:text-5xl lg:text-7xl 2xl:text-8xl leading-tight font-semibold bg-linear-[109.6deg] from-heading-gradient-start from-[52.82%] to-heading-gradient-end to-[103.54%]",
+  h2: "text-2xl md:text-3xl lg:text-4xl 2xl:text-[3.125rem] tracking-tight leading-tight font-semibold bg-linear-[109.6deg] from-heading-gradient-start from-[52.82%] to-heading-gradient-end to-[103.54%]",
+  h3: "text-xl lg:text-2xl 2xl:text-[2.5rem] tracking-tight leading-tight font-semibold bg-linear-[106.01deg] from-heading-gradient-start from-[50.33%] to-heading-gradient-end to-[94.05%]",
+  h4: "text-lg md:text-xl 2xl:text-4xl tracking-tight leading-tight font-semibold bg-linear-[106.01deg] from-heading-gradient-start from-[50.33%] to-heading-gradient-end to-[94.05%]",
 };
 
 const Heading = ({

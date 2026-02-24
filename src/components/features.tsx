@@ -25,7 +25,7 @@ import ServiceEnquiryImage from "../assets/service-enquiry.png";
 
 /*Card 1 */
 const IntuitiveCard = () => (
-  <LendersCard className="sm:pl-15 sm:pr-15 sm:border-t sm:border-r">
+  <LendersCard className="p-6 sm:p-15 lg:p-10 xl:p-12 border-b lg:border-b-0 lg:border-t lg:border-r border-black/10">
     <div className="flex flex-col sm:gap-6 gap-3 text-start">
       <CardHeader
         cardTitle="Intuitive & Agent Focused"
@@ -34,7 +34,7 @@ const IntuitiveCard = () => (
 
       <CardDescription>
         Our tool is designed with agencies & collection managers in mind,
-        <br className="sm:block hidden" /> ensuring user-friendly experience
+        <br className="xl:block hidden" /> ensuring user-friendly experience
         tailored to their needs
       </CardDescription>
     </div>
@@ -71,7 +71,7 @@ const IntuitiveCard = () => (
 
 /*Card 2*/
 const CustomizableCard = () => (
-  <LendersCard className="sm:pl-15 sm:border-t">
+  <LendersCard className="p-6 sm:p-15 lg:p-10 xl:p-12 border-b lg:border-b-0 lg:border-t border-black/10">
     <div className="flex flex-col sm:gap-6 gap-3 text-start">
       <CardHeader
         cardTitle="Highly Customizable"
@@ -80,7 +80,7 @@ const CustomizableCard = () => (
 
       <CardDescription>
         Our tool is designed with agencies & collection managers in mind,
-        <br className="sm:block hidden" /> ensuring user-friendly experience
+        <br className="xl:block hidden" /> ensuring user-friendly experience
         tailored to their needs
       </CardDescription>
     </div>
@@ -97,7 +97,7 @@ const CustomizableCard = () => (
 
 /*Card 3*/
 const DataCard = () => (
-  <LendersCard className="sm:p-15 p-4 sm:border-t sm:border-r overflow-hidden">
+  <LendersCard className="p-6 2xl:p-15 lg:p-10 xl:p-12 border-b lg:border-b-0 lg:border-t lg:border-r border-black/10 overflow-hidden">
     <div className="flex flex-col sm:gap-6 gap-3 text-start">
       <CardHeader
         cardTitle="Driven by Data"
@@ -106,28 +106,28 @@ const DataCard = () => (
 
       <CardDescription>
         Our data-driven approach equips collection managers with insights
-        <br className="sm:block hidden" /> to make informed & actionable
+        <br className="xl:block hidden" /> to make informed & actionable
         decisions
       </CardDescription>
     </div>
 
-    <CardContent className="relative overflow-visible flex flex-row items-center justify-center p-2 pt-6 sm:pt-10 pb-8 sm:pb-14 gap-4 sm:gap-6">
-      <div>
+    <CardContent className="relative overflow-visible flex flex-row items-center justify-between p-2 pt-6 sm:pt-10 pb-8 sm:pb-14 gap-3 sm:gap-6">
+      <div className="w-[58%]">
         <img
           src={HeroStatsImage}
           alt="hero-stats"
-          className="h-[160px] sm:h-[358px] object-contain rounded-xl sm:rounded-4xl"
+          className="w-full h-auto object-contain rounded-xl sm:rounded-4xl"
           style={{
             boxShadow: "0px 20px 170px 0px #1F354A2E",
           }}
         />
       </div>
 
-      <div className="flex flex-col justify-center gap-3 sm:gap-5">
-        <div>
+      <div className="flex flex-col justify-center gap-3 sm:gap-5 w-[38%]">
+        <div className="w-full">
           <img
             src={OperationalHealthImage}
-            className="h-[120px] sm:h-[220px]"
+            className="w-full h-auto rounded-xl sm:rounded-4xl"
             alt=""
             style={{
               boxShadow: "0px 40px 140px 0px #1F354A14",
@@ -136,7 +136,7 @@ const DataCard = () => (
         </div>
 
         <div
-          className="h-12 sm:h-20 w-20 sm:w-41.5 border-2 border-dashed border-gradient-start rounded-lg sm:rounded-2xl flex justify-center items-center"
+          className="w-full py-4 sm:py-7 border-2 border-dashed border-gradient-start rounded-lg sm:rounded-2xl flex justify-center items-center"
           style={{
             background:
               "linear-gradient(93.66deg, rgba(25, 82, 241, 0.14) 0%, rgba(65, 141, 248, 0.14) 98.87%)",
@@ -152,7 +152,7 @@ const DataCard = () => (
 /*Card 4*/
 const AgencyPartnersCard = () => {
   return (
-    <LendersCard className="sm:p-15 p-4 sm:border-t sm:pt-15 pr-0 ">
+    <LendersCard className="p-6 sm:p-15 lg:p-10 xl:p-12 lg:border-t border-black/10 lg:pr-0">
       <CardHeader
         cardTitle="Discover Agency Partners"
         icon={<DiscoverIcon className="sm:size-9.5 size-6" />}
@@ -160,7 +160,7 @@ const AgencyPartnersCard = () => {
 
       <CardDescription className="text-start">
         Discover top-performing, tech-driven agencies designed to
-        <br className="sm:block hidden" /> deliver results with minimal
+        <br className="xl:block hidden" /> deliver results with minimal
         overhead.
       </CardDescription>
 
@@ -176,7 +176,11 @@ const AgencyPartnersCard = () => {
           />
 
           <div className="absolute z-10 -right-1/3 -rotate-8 -bottom-4">
-            <img className="h-18 sm:h-27 object-contain" src={ServiceEnquiryImage} alt="service enquiry image" />
+            <img
+              className="h-18 sm:h-27 object-contain"
+              src={ServiceEnquiryImage}
+              alt="service enquiry image"
+            />
           </div>
         </div>
       </CardContent>
@@ -187,7 +191,7 @@ const AgencyPartnersCard = () => {
 const FeatureSection = () => {
   return (
     <section className="sm:mt-30 mt-16 mx-auto">
-      <Container className="sm:space-y-15 space-y-0">
+      <Container className="sm:space-y-15 space-y-8">
         <SectionHeader subTitle="For Lenders">
           We're changing the game with one
           <br className="sm:block hidden" /> complete agency management tool
@@ -202,7 +206,7 @@ const FeatureSection = () => {
             }}
           />
 
-          <div className="grid grid-cols-1 sm:grid-cols-2 w-full">
+          <div className="grid grid-cols-1 lg:grid-cols-2 w-full">
             <IntuitiveCard />
             <CustomizableCard />
             <DataCard />

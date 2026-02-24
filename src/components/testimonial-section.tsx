@@ -41,8 +41,8 @@ const TestimonialCard = ({ isCurrentActive }: { isCurrentActive: boolean }) => {
             />
 
             <div>
-              <p className="text-xl sm:text-[1.75rem] font-semibold">Priya</p>
-              <p className="font-medium text-sm sm:text-xl text-muted">
+              <p className="text-xl md:text-[1.75rem] font-semibold">Priya</p>
+              <p className="font-medium text-sm md:text-xl text-muted">
                 Head of Risk & Collections
               </p>
             </div>
@@ -50,7 +50,7 @@ const TestimonialCard = ({ isCurrentActive }: { isCurrentActive: boolean }) => {
 
           <QuoteEnd className="w-8 sm:w-auto h-auto" />
         </div>
-        <BodyText className="italic text-sm sm:text-base" color="black">
+        <BodyText className="italic text-sm md:text-base" color="black">
           Since implementing the Collectedge platform, we've seen a 40%
           improvement in resolving delinquent payment disputes within the first
           30 days. The automation and transparency it brings have transformed

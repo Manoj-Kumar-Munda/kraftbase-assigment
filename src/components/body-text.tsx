@@ -16,12 +16,12 @@ const BodyText = ({
   return (
     <p
       className={cn(
-        "sm:text-xl lg:text-2xl font-medium tracking-normal",
+        "md:text-xl 2xl:text-2xl font-medium tracking-normal",
         className,
         {
           "text-muted": color == "muted",
           "text-secondary-foreground": color == "black",
-          "text-lg lg:text-xl font-normal": size == "small",
+          "text-lg 2xl:text-xl font-normal": size == "small",
         },
       )}
     >

@@ -22,13 +22,16 @@ const AgencySection = () => {
         <div className="mt-10 sm:mt-13.5 mx-auto w-full flex flex-col lg:flex-row gap-6 sm:gap-10 items-stretch">
           {/* left side */}
           <div className="flex flex-col gap-6 sm:gap-8 w-full lg:basis-1/2">
-            <div className="flex flex-col gap-6 sm:gap-8 items-center max-w-[576px] w-full">
-              <Heading as="h4" className="font-semibold text-center">
+            <div className="flex flex-col gap-6 sm:gap-8 items-center lg:max-w-[576px] w-full">
+              <Heading
+                as="h4"
+                className="font-semibold text-center w-full lg:w-auto"
+              >
                 Accelerate Business Growth
               </Heading>
 
               <div
-                className="h-1.5 relative w-full"
+                className="h-1.5 relative w-full lg:max-w-[576px]"
                 style={{
                   backgroundImage:
                     "linear-gradient(93.66deg, rgba(25, 82, 241, 0.06) 0%, rgba(65, 141, 248, 0.06) 98.87%)",
@@ -90,16 +93,16 @@ const AgencySection = () => {
 
           {/* right side */}
           <div className="flex flex-col gap-6 sm:gap-8 w-full lg:basis-1/2">
-            <div className="flex flex-col gap-6 sm:gap-8 items-center max-w-[576px] w-full">
+            <div className="flex flex-col gap-6 sm:gap-8 items-center lg:max-w-[576px] w-full">
               <Heading
                 as="h4"
-                className="font-normal text-center sm:text-nowrap"
+                className="font-normal text-center sm:text-nowrap w-full lg:w-auto"
               >
-                Technologiy & Data driven operations
+                Technology & Data driven operations
               </Heading>
 
               <div
-                className="h-1.5 relative w-full"
+                className="h-1.5 relative w-full lg:max-w-[576px]"
                 style={{
                   backgroundImage:
                     "linear-gradient(93.66deg, rgba(25, 82, 241, 0.06) 0%, rgba(65, 141, 248, 0.06) 98.87%)",
