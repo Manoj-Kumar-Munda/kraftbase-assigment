@@ -15,11 +15,15 @@ const BodyText = ({
 }: BodyTextProps) => {
   return (
     <p
-      className={cn("text-2xl font-medium tracking-normal", className, {
-        "text-muted": color == "muted",
-        "text-secondary-foreground": color == "black",
-        "text-xl font-normal": size == "small",
-      })}
+      className={cn(
+        "sm:text-xl lg:text-2xl font-medium tracking-normal",
+        className,
+        {
+          "text-muted": color == "muted",
+          "text-secondary-foreground": color == "black",
+          "text-lg lg:text-xl font-normal": size == "small",
+        },
+      )}
     >
       {children}
     </p>

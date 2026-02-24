@@ -12,7 +12,7 @@ export const CardHeader = ({
   cardTitle: string;
   icon?: React.ReactNode;
 }) => (
-  <div className={cn("flex items-center gap-4", className)}>
+  <div className={cn("flex items-center sm:gap-4 gap-2", className)}>
     {icon}
     <Heading as="h3">{cardTitle}</Heading>
   </div>
@@ -35,7 +35,7 @@ export const CardContent = ({
 }) => (
   <div
     className={cn(
-      "rounded-4xl py-15 pr-10 border-2 relative overflow-hidden border-black/5",
+      "rounded-3xl sm:rounded-4xl py-8 sm:py-15 pr-4 sm:pr-10 border-2 relative overflow-hidden border-black/5",
       className,
     )}
   >
@@ -53,7 +53,7 @@ const LendersCard = ({
   return (
     <div
       className={cn(
-        "flex flex-col min-w-0 gap-10 overflow-hidden h-full pb-15 pt-15 border-black/10 bg-white",
+        "flex flex-col min-w-0 sm:gap-10 gap-6 overflow-hidden h-full pb-8 sm:pb-15 pt-8 sm:pt-15 px-4 sm:px-0 border-black/10 bg-white",
         className,
       )}
     >

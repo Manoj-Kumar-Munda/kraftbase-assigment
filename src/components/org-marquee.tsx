@@ -19,42 +19,49 @@ const orgs = [
 
 export default function OrgMarquee() {
   return (
-    <div className="mt-32 w-full max-w-5xl mx-auto px-4">
-      <div className="flex w-full justify-center mb-15 px-8">
-        <div className="hero-divider flex items-center gap-6 w-full ">
+    <div className="mt-16 sm:mt-32 w-full max-w-5xl mx-auto px-4">
+      <div className="flex w-full justify-center mb-8 sm:mb-15 px-2 sm:px-8">
+        <div className="hero-divider flex items-center gap-3 sm:gap-6 w-full">
           <BodyText>
-            Join{" "}
-            <span className="text-foreground font-extrabold ">4,000+ </span>
+            Join <span className="text-foreground font-extrabold">4,000+ </span>
             Companies Already Grow
           </BodyText>
         </div>
       </div>
 
       <div
-        className="relative flex overflow-hidden group gap-8 py-4 w-full"
+        className="relative flex overflow-hidden group gap-4 sm:gap-8 py-2 sm:py-4 w-full"
         style={{
           maskImage:
             "linear-gradient(to right, transparent, black 15%, black 85%, transparent)",
         }}
       >
-        <div className="flex shrink-0 w-max gap-8 animate-marquee">
+        <div className="flex shrink-0 w-max gap-4 sm:gap-8 animate-marquee">
           {[...orgs, ...orgs].map((org, idx) => (
             <div
               key={`org1-${org.id}-${idx}`}
-              className="flex items-center justify-center h-15.5 p-5 border border-gray-200/60 rounded-2xl"
+              className="flex items-center justify-center h-11 sm:h-15.5 px-3 sm:p-5 border border-gray-200/60 rounded-xl sm:rounded-2xl"
             >
-              <img src={org.src} alt={org.alt} className="object-contain" />
+              <img
+                src={org.src}
+                alt={org.alt}
+                className="object-contain h-5 sm:h-auto"
+              />
             </div>
           ))}
         </div>
 
-        <div className="flex shrink-0 w-max gap-8 animate-marquee ">
+        <div className="flex shrink-0 w-max gap-4 sm:gap-8 animate-marquee">
           {[...orgs, ...orgs].map((org, idx) => (
             <div
               key={`dup-${org.id}-${idx}`}
-              className="flex items-center justify-center h-15.5 p-5 border border-gray-200/60 rounded-xl bg-gray-50/30"
+              className="flex items-center justify-center h-11 sm:h-15.5 px-3 sm:p-5 border border-gray-200/60 rounded-xl sm:rounded-2xl bg-gray-50/30"
             >
-              <img src={org.src} alt={org.alt} className="object-contain" />
+              <img
+                src={org.src}
+                alt={org.alt}
+                className="object-contain h-5 sm:h-auto"
+              />
             </div>
           ))}
         </div>

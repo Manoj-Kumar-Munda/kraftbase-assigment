@@ -84,9 +84,9 @@ const Hero = () => {
     <section className="w-full relative overflow-x-clip overflow-y-visible text-center">
       <HeroCards />
 
-      <div className="max-w-6xl mx-auto space-y-16 relative z-20 pt-10">
-        <div className="space-y-8">
-          <div className="inline-flex gap-4 items-center">
+      <div className="max-w-6xl mx-auto space-y-8 sm:space-y-16 relative z-20 pt-10">
+        <div className="space-y-4 sm:space-y-8">
+          <div className="inline-flex gap-2 sm:gap-4 items-center flex-wrap justify-center">
             <AvatarGroup />
             <BodyText>Businesses Rely on Collectedge</BodyText>
           </div>
@@ -104,12 +104,12 @@ const Hero = () => {
         <div className="inline-flex gap-6 lg:gap-11 items-center">
           <Button variant="primary">
             Get free Trial
-            <ArrowUpRight />
+            <ArrowUpRight  className="size-4 sm:size-6"/>
           </Button>
 
           <Button variant="secondary" className="flex gap-2">
             How we work
-            <ArrowDownRight />
+            <ArrowDownRight className="size-4 sm:size-6"/>
           </Button>
         </div>
       </div>
