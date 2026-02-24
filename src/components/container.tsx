@@ -8,7 +8,7 @@ interface ContainerProps {
 
 const Container: React.FC<ContainerProps> = ({ children, className }) => {
   return (
-    <div className={cn("w-full max-w-8xl mx-auto", className)}>
+    <div className={cn("w-full max-w-8xl mx-auto 8xl:px-20 ", className)}>
       {children}
     </div>
   );

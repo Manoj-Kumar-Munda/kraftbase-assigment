@@ -259,7 +259,7 @@ const FeatureSection = () => {
           <br /> complete agency management tool
         </SectionHeader>
 
-        <div className="relative max-w-fit mx-auto">
+        <div className="relative mx-auto">
           <div
             className="absolute left-1/2 -translate-x-1/2 w-[80%] h-[200px] -bottom-8 -z-10 rounded-full"
             style={{
@@ -268,7 +268,7 @@ const FeatureSection = () => {
             }}
           />
 
-          <div className="grid grid-cols-2">
+          <div className="grid grid-cols-2 w-full">
             <IntuitiveCard />
             <CustomizableCard />
             <DataCard />
