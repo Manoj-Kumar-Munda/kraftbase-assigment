@@ -7,6 +7,7 @@ import UserPriya from "../assets/priya.jpg";
 import QuoteEnd from "../assets/quote-end.svg?react";
 import FacebookIcon from "../assets/fb.svg?react";
 import { cn } from "../lib/utils";
+import BodyText from "./body-text";
 
 const TestimonialCard = ({ isCurrentActive }: { isCurrentActive: boolean }) => {
   return (
@@ -44,7 +45,7 @@ const TestimonialCard = ({ isCurrentActive }: { isCurrentActive: boolean }) => {
 
             <div>
               <p className="text-[1.75rem] font-semibold">Priya</p>
-              <p className="font-medium text-2xl text-muted">
+              <p className="font-medium text-xl text-muted">
                 Head of Risk & Collections
               </p>
             </div>
@@ -52,14 +53,14 @@ const TestimonialCard = ({ isCurrentActive }: { isCurrentActive: boolean }) => {
 
           <QuoteEnd />
         </div>
-        <p className="text-2xl italic font-medium">
+        <BodyText className="italic" color="black">
           Since implementing the Collectedge platform, we've seen a 40%
           improvement in resolving delinquent payment disputes within the first
           30 days. The automation and transparency it brings have transformed
           how our collections team operates — reducing manual overhead and
           improving customer trust. It’s become an essential part of our risk
           management toolkit.
-        </p>
+        </BodyText>
 
         <div className="flex justify-between items-center">
           <div className="relative flex justify-start gap-2">
@@ -77,7 +78,7 @@ const TestimonialCard = ({ isCurrentActive }: { isCurrentActive: boolean }) => {
 
       <div
         className={cn(
-          "inline-flex mx-auto gap-4",
+          "flex justify-center gap-4",
           !isCurrentActive && " hidden",
         )}
       >

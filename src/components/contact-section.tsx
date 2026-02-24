@@ -4,6 +4,7 @@ import Container from "./container";
 import SectionHeader from "./section-heading";
 
 import FlashIcon from "../assets/flash.svg?react";
+import BodyText from "./body-text";
 
 const ContactSection = () => {
   return (
@@ -18,10 +19,10 @@ const ContactSection = () => {
             <br /> form on the website
           </SectionHeader>
 
-          <p className="text-center text-2xl text-muted font-medium">
+          <BodyText className="text-center">
             Lorem Ipsum is simply dummy text of the printing and
             <br /> typesetting industry. Lorem Ipsum has been the industry's
-          </p>
+          </BodyText>
 
           <Button variant="primary" className="mt-4">
             Get Started
@@ -36,23 +37,11 @@ const ContactSection = () => {
             <div className="grid grid-cols-3 gap-10 text-start">
               <div>
                 <h4 className="text-xl font-semibold mb-9">Navigation</h4>
-                <ul className="space-y-3.5">
-                  <li>
-                    <a href="#" className="text-lg text-muted">
-                      Home
-                    </a>
-                  </li>
-                  <li>
-                    <a href="#" className="text-lg text-muted">
-                      For Lenders
-                    </a>
-                  </li>
-                  <li>
-                    <a href="#" className="text-lg text-muted">
-                      For Collection Agencies
-                    </a>
-                  </li>
-                </ul>
+                <div className="space-y-3.5">
+                  <BodyText size="small">Home</BodyText>
+                  <BodyText size="small">For Lenders</BodyText>
+                  <BodyText size="small">For Collection Agencies</BodyText>
+                </div>
               </div>
 
               <div className="flex flex-col items-center text-center">
@@ -60,12 +49,12 @@ const ContactSection = () => {
                   <FlashIcon className="size-6" />
                   <span className="text-xl font-bold">Collectedge</span>
                 </div>
-                <p className="text-muted text-lg ">
+                <BodyText className="text-center text-nowrap" size="small">
                   Our tool is designed with agencies & collection managers in
                   mind,
                   <br /> ensuring user-friendly experience tailored to their
                   needs
-                </p>
+                </BodyText>
               </div>
 
               <div className="flex flex-col items-end text-start">
@@ -74,16 +63,19 @@ const ContactSection = () => {
                   <ul className="space-y-3.5">
                     <li className="flex items-center gap-3">
                       <Mail className="size-5 text-muted shrink-0" />
-                      <span className="text-lg text-muted ">
+                      <BodyText
+                        className="text-center text-nowrap"
+                        size="small"
+                      >
                         info@letsdial.com
-                      </span>
+                      </BodyText>
                     </li>
                     <li className="flex items-start gap-3">
                       <MapPin className="size-5 text-muted shrink-0 mt-1" />
-                      <span className="text-lg text-muted">
+                      <BodyText className="text-nowrap" size="small">
                         Lorem Ipsum is simply dummy
                         <br /> text of the printing
-                      </span>
+                      </BodyText>
                     </li>
                   </ul>
                 </div>

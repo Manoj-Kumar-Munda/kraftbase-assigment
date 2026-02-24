@@ -1,6 +1,7 @@
 import Heading from "./heading";
 import { cn } from "../lib/utils";
 import type React from "react";
+import BodyText from "./body-text";
 
 export const CardHeader = ({
   className,
@@ -23,7 +24,7 @@ export const CardDescription = ({
 }: {
   className?: string;
   children: React.ReactNode;
-}) => <p className={cn("text-2xl text-muted", className)}>{children}</p>;
+}) => <BodyText className={`font-normal ${className}`}>{children}</BodyText>;
 
 export const CardContent = ({
   className,

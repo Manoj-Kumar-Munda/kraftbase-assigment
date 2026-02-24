@@ -5,6 +5,7 @@ import org4 from "../assets/orgs/org-4.png";
 import org5 from "../assets/orgs/org-5.png";
 import org6 from "../assets/orgs/org-6.png";
 import org7 from "../assets/orgs/org-7.png";
+import BodyText from "./body-text";
 
 const orgs = [
   { id: 1, src: org1, alt: "Logo 1" },
@@ -20,13 +21,13 @@ export default function OrgMarquee() {
   return (
     <div className="mt-32 w-full max-w-5xl mx-auto px-4">
       <div className="flex w-full justify-center mb-15 px-8">
-        <p className="hero-divider flex items-center gap-6 w-full text-muted font-bold text-2xl">
-          <span className="">
+        <div className="hero-divider flex items-center gap-6 w-full ">
+          <BodyText>
             Join{" "}
             <span className="text-foreground font-extrabold ">4,000+ </span>
             Companies Already Grow
-          </span>
-        </p>
+          </BodyText>
+        </div>
       </div>
 
       <div

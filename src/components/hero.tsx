@@ -13,6 +13,7 @@ import DollarIcon from "../assets/DollarIcon.svg?react";
 import FlashIcon from "../assets/ServiceFlashIcon.svg?react";
 import SpeedometorIcon from "../assets/speedometor.svg?react";
 import CallIcon from "../assets/CallIcon.svg?react";
+import BodyText from "./body-text";
 
 const HeroCards = () => {
   return (
@@ -80,27 +81,25 @@ const HeroCards = () => {
 
 const Hero = () => {
   return (
-    <section className="w-full relative overflow-x-clip overflow-y-visible">
+    <section className="w-full relative overflow-x-clip overflow-y-visible text-center">
       <HeroCards />
 
       <div className="max-w-6xl mx-auto space-y-16 relative z-20 pt-10">
         <div className="space-y-8">
           <div className="inline-flex gap-4 items-center">
             <AvatarGroup />
-            <span className="text-muted text-xl lg:text-2xl tracking-normal font-medium capitalize">
-              Businesses rely on Collectedge
-            </span>
+            <BodyText>Businesses Rely on Collectedge</BodyText>
           </div>
           <Heading as="h1" className="leading-[1.14]">
             Unified Platform for Late-Stage DPD Resolution.
           </Heading>
         </div>
 
-        <p className="text-xl lg:text-2xl text-muted font-medium">
+        <BodyText>
           Our tool is designed with agencies & collection managers in mind,
           <br className="hidden md:block" />
           ensuring user-friendly experience tailored to their needs
-        </p>
+        </BodyText>
 
         <div className="inline-flex gap-6 lg:gap-11 items-center">
           <Button variant="primary">

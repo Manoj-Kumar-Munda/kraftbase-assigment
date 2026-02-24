@@ -7,6 +7,7 @@ import SearchCheckboxIcon from "../assets/search-checkbox.svg";
 import Container from "./container";
 import HalfCircle from "../assets/half-circle.svg?react";
 import DashedInner from "../assets/dashed-inner.svg?react";
+import BodyText from "./body-text";
 
 const AgencySection = () => {
   return (
@@ -83,7 +84,7 @@ const AgencySection = () => {
                   <HalfCircle />
                   <DashedInner className="absolute bottom-2 left-11" />
 
-                  <div className="absolute left-[48%] -translate-x-1/2  space-y-4.5 bottom-4">
+                  <div className="absolute left-[48%] -translate-x-1/2  space-y-4.5 bottom-4 text-center">
                     <span className="font-semibold text-5xl">70%</span>
                     <div className="">
                       <p className=" font-semibold text-lg">
@@ -116,9 +117,9 @@ const AgencySection = () => {
                   alt="service"
                 />
               </div>
-              <p className="text-2xl font-medium text-black text-start w-full">
+              <BodyText color="black">
                 Get more volume in your serviceable pincodes
-              </p>
+              </BodyText>
             </div>
 
             {/* Item 2 */}
@@ -130,10 +131,10 @@ const AgencySection = () => {
                   alt="tool"
                 />
               </div>
-              <p className="text-2xl font-medium text-black text-start w-full">
+              <BodyText color="black">
                 Manage all allocations on a single tool allowing you to maximize
                 resource utilization.
-              </p>
+              </BodyText>
             </div>
 
             {/* Item 3 */}
@@ -145,10 +146,10 @@ const AgencySection = () => {
                   alt="search"
                 />
               </div>
-              <p className="text-2xl font-medium text-black text-start w-full">
+              <BodyText color="black">
                 Discover pincodes with high potential to expand your
                 serviceability
-              </p>
+              </BodyText>
             </div>
           </div>
         </div>

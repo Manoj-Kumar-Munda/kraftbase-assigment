@@ -12,6 +12,7 @@
   --heading-gradient-end: #1948bd;
   --foreground: #0d0d0d;
   --screen-8xl: 120rem;
+  --secondary-foreground: #020218;
 }
 
 @theme inline {
@@ -27,6 +28,7 @@
   --color-muted: var(--muted);
   --breakpoint-8xl: 120rem;
   --spacing-8xl: 120rem;
+  --color-secondary-foreground: var(--secondary-foreground);
 }
 
 @layer base {
@@ -101,6 +103,7 @@
       rgba(206, 213, 249, 0.61) 20.94%,
       rgba(255, 255, 255, 0.61) 38.74%
     );
+    background-size: cover;
   }
 }
 

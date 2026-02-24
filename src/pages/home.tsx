@@ -7,12 +7,14 @@ import ContactSection from "../components/contact-section";
 
 const Homepage = () => {
   return (
-    <div className="h-dvh w-full">
-      <div className="text-center py-4.5 w-full hero-bg">
-        <Navbar />
+    <div className="h-dvh w-full overflow-x-hidden">
+      <div className=" w-full">
+        <div className="hero-bg py-4.5">
+          <Navbar />
+          <Hero />
+        </div>
 
         <main className="pt-7">
-          <Hero />
           <FeatureSection />
           <AgencySection />
           <TestimonialSection />
