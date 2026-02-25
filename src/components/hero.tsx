@@ -91,7 +91,19 @@ const Hero = () => {
             <BodyText>Businesses Rely on Collectedge</BodyText>
           </div>
           <Heading as="h1" className="leading-[1.14]">
-            Unified Platform for Late-Stage DPD Resolution.
+            Unified Platform for Late-Stage{" "}
+            <span className="relative inline-block pl-3 sm:pl-4 z-10">
+              <span className="relative z-10 bg-clip-text text-transparent bg-linear-[109.6deg] from-heading-gradient-start from-[52.82%] to-heading-gradient-end to-[103.54%]">
+                DPD Resolution.
+              </span>
+              <span
+                className="absolute left-0 w-[110%] top-0 bottom-0 -z-10 border-l-[3px] border-[#1952f1]"
+                style={{
+                  background:
+                    "linear-gradient(93.66deg, rgba(25, 82, 241, 0.0931) 0%, rgba(65, 141, 248, 0) 98.87%)",
+                }}
+              />
+            </span>
           </Heading>
         </div>
 
@@ -108,7 +120,8 @@ const Hero = () => {
             <span
               className="absolute -z-10 w-full h-full -bottom-full scale-x-[1.3] scale-y-150 block"
               style={{
-                background: "linear-gradient(181.68deg, rgba(28, 82, 223, 0.4) 1.06%, rgba(28, 82, 223, 0) 98.23%)",
+                background:
+                  "linear-gradient(181.68deg, rgba(28, 82, 223, 0.4) 1.06%, rgba(28, 82, 223, 0) 98.23%)",
 
                 filter: "blur(52px)",
               }}
