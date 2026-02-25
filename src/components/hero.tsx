@@ -102,9 +102,17 @@ const Hero = () => {
         </BodyText>
 
         <div className="flex gap-6 sm:gap-11 items-center justify-center">
-          <Button variant="primary">
+          <Button variant="primary" className="relative z-40">
             Get free Trial
             <ArrowUpRight className="size-4 sm:size-6" />
+            <span
+              className="absolute -z-10 w-full h-full -bottom-full scale-x-[1.3] scale-y-150 block"
+              style={{
+                background: "linear-gradient(181.68deg, rgba(28, 82, 223, 0.4) 1.06%, rgba(28, 82, 223, 0) 98.23%)",
+
+                filter: "blur(52px)",
+              }}
+            />
           </Button>
 
           <Button variant="secondary" className="flex gap-2">

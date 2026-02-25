@@ -97,13 +97,16 @@
   }
 
   .hero-bg {
-    background: linear-gradient(
-      183.44deg,
-      rgba(202, 235, 253, 0.61) 4.45%,
-      rgba(206, 213, 249, 0.61) 20.94%,
-      rgba(255, 255, 255, 0.61) 38.74%
-    );
-    background-size: cover;
+    background:
+      linear-gradient(
+          183.44deg,
+          rgba(202, 235, 253, 0.61) 4.45%,
+          rgba(206, 213, 249, 0.61) 20.94%,
+          rgba(255, 255, 255, 0.61) 38.74%
+        )
+        center / cover no-repeat,
+      url(./assets/hero-bg-layer-left.png) -10% 50% / 100% 100% no-repeat,
+      url(./assets/hero-bg-layer-right.png) 100% 50% / 100% 100% no-repeat;
   }
 }
 
